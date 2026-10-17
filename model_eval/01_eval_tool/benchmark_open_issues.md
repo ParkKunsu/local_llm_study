@@ -94,7 +94,7 @@ OLLAMA_NUM_PARALLEL:                 16    → 4      # 16384×16이면 24GB 초
 
 ### B-2. 문서가 미검증 가설을 단정형으로 서술 중
 
-`benchmark_how_to_read.md` 1-③과 `benchmark_selection.md`의 "공식 수치와 왜 다른가"가 A-1의 MoE 설명을 **확인된 원인처럼** 적고 있다. A-1 결과가 나오기 전까지는 "유력한 설명"이다. A-1 완료 시 확정하거나 철회한다.
+`benchmark_how_to_read.md` 1-③과 `benchmark_selection.md` §5 "공식 수치와의 차이"가 A-1의 MoE 설명을 **확인된 원인처럼** 적고 있다. A-1 결과가 나오기 전까지는 "유력한 설명"이다. A-1 완료 시 확정하거나 철회한다.
 
 ---
 

@@ -62,7 +62,7 @@
 
 > **실무적 결론: thinking을 끄고 로컬에서 쓰면 26b는 지식은 26B급, 추론은 4B급이다.** 26b를 택할 이유는 추론이 아니라 지식 태스크에 있다. 추론이 필요하면 thinking을 켜거나 31b(dense)로 간다.
 
-공식 수치와의 관계는 [`benchmark_selection.md`](./benchmark_selection.md#공식-수치와-왜-다른가) 참조.
+공식 수치와의 관계는 [`benchmark_selection.md`](./benchmark_selection.md#5-공식-수치와의-차이) 참조.
 
 **④ 크기 대비 효율**
 12b(7.6GB)가 18GB짜리 26b와 대등하고 STEM은 이긴다. 실무 선택지는 사실상 **12b(가성비) vs 31b(성능)** 둘이고, 26b는 자리가 애매하다.
