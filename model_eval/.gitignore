@@ -1,0 +1,6 @@
+__pycache__/
+01_eval_tool/bigcode-evaluation-harness/
+01_eval_tool/scripts/run_log.txt
+01_eval_tool/lm-evaluation-harness/
+# 상위 .gitignore의 *.log 규칙 예외: 문서가 가리키는 결과 원본 로그
+!01_eval_tool/eval/*.log

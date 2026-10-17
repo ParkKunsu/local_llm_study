@@ -1,0 +1,1249 @@
+2026-07-25:20:19:45 INFO     [config.evaluate_config:307] Using default fewshot_as_multiturn=True.
+2026-07-25:20:19:51 INFO     [_cli.run:388] Selected Tasks: ['ifeval']
+2026-07-25:20:19:52 INFO     [evaluator:214] Setting random seed to 0 | Setting numpy seed to 1234 | Setting torch manual seed to 1234 | Setting fewshot manual seed to 1234
+2026-07-25:20:19:52 WARNING  [evaluator:226] generation_kwargs: {'reasoning_effort': 'none'} specified through cli, these settings will update set parameters in yaml tasks. Ensure 'do_sample=True' for non-greedy decoding!
+2026-07-25:20:19:52 INFO     [evaluator:239] Initializing local-chat-completions model, with arguments: {'model': 'gemma4:e2b', 'base_url': 'http://localhost:11434/v1/chat/completions', 'num_concurrent': 16, 'tokenized_requests': False, 'max_length': 8192, 'eos_string': '<end_of_turn>', 'max_gen_toks': 1024}
+2026-07-25:20:19:52 INFO     [models.api_models:179] Using max length 8192 - 1
+2026-07-25:20:19:52 INFO     [models.api_models:200] Using tokenizer None
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-07-25:20:19:56 INFO     [evaluator_utils:446] Selected tasks:
+2026-07-25:20:19:56 INFO     [evaluator_utils:480] Task: ifeval (ifeval/ifeval.yaml)
+2026-07-25:20:19:56 INFO     [evaluator:314] ifeval: Using gen_kwargs: {'until': [], 'do_sample': False, 'temperature': 0.0, 'max_gen_toks': 1280, 'reasoning_effort': 'none'}
+2026-07-25:20:19:56 INFO     [api.task:312] Building contexts for ifeval on rank 0...
+  0%|          | 0/541 [00:00<?, ?it/s]100%|██████████| 541/541 [00:00<00:00, 74605.24it/s]
+2026-07-25:20:19:56 INFO     [evaluator:585] Running generate_until requests
+2026-07-25:20:19:56 INFO     [models.api_models:747] Tokenized requests are disabled. Context + generation length is not checked.
+Requesting API:   0%|          | 0/541 [00:00<?, ?it/s]Requesting API:   0%|          | 1/541 [00:27<4:04:13, 27.14s/it]Requesting API:   0%|          | 2/541 [00:51<3:48:18, 25.41s/it]Requesting API:   1%|          | 3/541 [01:02<2:51:25, 19.12s/it]Requesting API:   1%|          | 4/541 [01:17<2:33:21, 17.13s/it]Requesting API:   1%|          | 5/541 [01:34<2:32:47, 17.10s/it]Requesting API:   1%|          | 6/541 [01:58<2:54:18, 19.55s/it]Requesting API:   1%|▏         | 7/541 [02:26<3:20:00, 22.47s/it]Requesting API:   1%|▏         | 8/541 [02:37<2:44:44, 18.54s/it]Requesting API:   2%|▏         | 9/541 [03:02<3:04:54, 20.85s/it]Requesting API:   2%|▏         | 10/541 [03:38<3:43:36, 25.27s/it]Requesting API:   2%|▏         | 11/541 [03:50<3:07:24, 21.22s/it]Requesting API:   2%|▏         | 12/541 [03:57<2:30:54, 17.12s/it]Requesting API:   2%|▏         | 13/541 [04:04<2:02:35, 13.93s/it]Requesting API:   3%|▎         | 14/541 [04:17<2:00:46, 13.75s/it]Requesting API:   3%|▎         | 15/541 [04:24<1:42:13, 11.66s/it]Requesting API:   3%|▎         | 16/541 [04:25<1:12:51,  8.33s/it]Requesting API:   3%|▎         | 17/541 [04:25<51:59,  5.95s/it]  Requesting API:   3%|▎         | 18/541 [04:27<40:00,  4.59s/it]Requesting API:   4%|▎         | 19/541 [04:28<30:33,  3.51s/it]Requesting API:   4%|▎         | 20/541 [04:29<24:47,  2.85s/it]Requesting API:   4%|▍         | 21/541 [04:40<47:04,  5.43s/it]Requesting API:   4%|▍         | 22/541 [04:45<44:02,  5.09s/it]Requesting API:   4%|▍         | 23/541 [04:52<49:24,  5.72s/it]Requesting API:   4%|▍         | 24/541 [05:08<1:17:25,  8.99s/it]Requesting API:   5%|▍         | 25/541 [05:40<2:15:46, 15.79s/it]Requesting API:   5%|▍         | 26/541 [06:08<2:46:48, 19.43s/it]Requesting API:   5%|▍         | 27/541 [06:18<2:22:51, 16.68s/it]Requesting API:   5%|▌         | 28/541 [06:20<1:45:22, 12.32s/it]Requesting API:   5%|▌         | 29/541 [06:23<1:20:01,  9.38s/it]Requesting API:   6%|▌         | 30/541 [06:29<1:11:05,  8.35s/it]Requesting API:   6%|▌         | 31/541 [06:34<1:03:27,  7.47s/it]Requesting API:   6%|▌         | 32/541 [07:34<3:15:10, 23.01s/it]Requesting API:   6%|▌         | 33/541 [07:35<2:20:50, 16.63s/it]Requesting API:   6%|▋         | 34/541 [07:39<1:48:21, 12.82s/it]Requesting API:   6%|▋         | 35/541 [07:46<1:33:01, 11.03s/it]Requesting API:   7%|▋         | 36/541 [07:47<1:08:30,  8.14s/it]Requesting API:   7%|▋         | 37/541 [08:02<1:23:57, 10.00s/it]Requesting API:   7%|▋         | 38/541 [08:57<3:16:34, 23.45s/it]Requesting API:   7%|▋         | 39/541 [09:03<2:34:21, 18.45s/it]Requesting API:   7%|▋         | 40/541 [09:22<2:34:55, 18.55s/it]Requesting API:   8%|▊         | 41/541 [10:10<3:48:21, 27.40s/it]Requesting API:   8%|▊         | 42/541 [10:19<3:00:28, 21.70s/it]Requesting API:   8%|▊         | 43/541 [10:21<2:12:49, 16.00s/it]Requesting API:   8%|▊         | 44/541 [10:35<2:07:19, 15.37s/it]Requesting API:   8%|▊         | 45/541 [10:55<2:17:21, 16.62s/it]Requesting API:   9%|▊         | 46/541 [10:57<1:40:37, 12.20s/it]Requesting API:   9%|▊         | 47/541 [11:09<1:41:53, 12.38s/it]Requesting API:   9%|▉         | 48/541 [11:24<1:47:59, 13.14s/it]Requesting API:   9%|▉         | 49/541 [11:53<2:25:01, 17.69s/it]Requesting API:   9%|▉         | 50/541 [12:40<3:36:33, 26.46s/it]Requesting API:   9%|▉         | 51/541 [12:41<2:33:58, 18.85s/it]Requesting API:  10%|▉         | 52/541 [12:44<1:55:03, 14.12s/it]2026-07-25:20:32:59 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:32:59 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  10%|▉         | 53/541 [13:07<2:15:55, 16.71s/it]Requesting API:  10%|▉         | 54/541 [13:24<2:18:00, 17.00s/it]Requesting API:  10%|█         | 55/541 [13:28<1:46:25, 13.14s/it]Requesting API:  10%|█         | 56/541 [13:38<1:38:38, 12.20s/it]Requesting API:  11%|█         | 57/541 [13:47<1:30:30, 11.22s/it]Requesting API:  11%|█         | 58/541 [14:10<1:56:48, 14.51s/it]Requesting API:  11%|█         | 59/541 [14:28<2:05:05, 15.57s/it]Requesting API:  11%|█         | 60/541 [14:30<1:33:12, 11.63s/it]Requesting API:  11%|█▏        | 61/541 [15:04<2:26:54, 18.36s/it]Requesting API:  11%|█▏        | 62/541 [15:22<2:26:09, 18.31s/it]Requesting API:  12%|█▏        | 63/541 [16:12<3:40:48, 27.72s/it]Requesting API:  12%|█▏        | 64/541 [16:32<3:22:17, 25.45s/it]Requesting API:  12%|█▏        | 65/541 [16:51<3:06:58, 23.57s/it]Requesting API:  12%|█▏        | 66/541 [17:13<3:02:45, 23.08s/it]Requesting API:  12%|█▏        | 67/541 [17:18<2:18:41, 17.56s/it]Requesting API:  13%|█▎        | 68/541 [17:22<1:46:00, 13.45s/it]Requesting API:  13%|█▎        | 69/541 [17:39<1:55:09, 14.64s/it]2026-07-25:20:38:22 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:38:22 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:38:26 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:38:26 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:38:36 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:38:36 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:38:45 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:38:45 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  13%|█▎        | 70/541 [18:53<4:14:16, 32.39s/it]Requesting API:  13%|█▎        | 71/541 [18:58<3:09:47, 24.23s/it]Requesting API:  13%|█▎        | 72/541 [19:21<3:06:04, 23.80s/it]Requesting API:  13%|█▎        | 73/541 [19:29<2:28:57, 19.10s/it]Requesting API:  14%|█▎        | 74/541 [19:53<2:40:00, 20.56s/it]Requesting API:  14%|█▍        | 75/541 [19:59<2:05:18, 16.13s/it]Requesting API:  14%|█▍        | 76/541 [20:08<1:49:24, 14.12s/it]Requesting API:  14%|█▍        | 77/541 [20:11<1:21:43, 10.57s/it]Requesting API:  14%|█▍        | 78/541 [20:26<1:31:40, 11.88s/it]Requesting API:  15%|█▍        | 79/541 [20:38<1:33:43, 12.17s/it]Requesting API:  15%|█▍        | 80/541 [21:01<1:57:59, 15.36s/it]Requesting API:  15%|█▍        | 81/541 [21:19<2:02:24, 15.97s/it]Requesting API:  15%|█▌        | 82/541 [21:21<1:30:03, 11.77s/it]Requesting API:  15%|█▌        | 83/541 [21:33<1:32:11, 12.08s/it]Requesting API:  16%|█▌        | 84/541 [22:10<2:27:45, 19.40s/it]Requesting API:  16%|█▌        | 85/541 [22:27<2:22:35, 18.76s/it]Requesting API:  16%|█▌        | 86/541 [22:53<2:39:30, 21.03s/it]Requesting API:  16%|█▌        | 87/541 [22:54<1:53:45, 15.03s/it]Requesting API:  16%|█▋        | 88/541 [23:10<1:53:54, 15.09s/it]Requesting API:  16%|█▋        | 89/541 [23:12<1:24:20, 11.20s/it]Requesting API:  17%|█▋        | 90/541 [24:10<3:11:11, 25.44s/it]Requesting API:  17%|█▋        | 91/541 [24:51<3:45:38, 30.09s/it]2026-07-25:20:45:06 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:45:06 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:45:08 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:45:08 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  17%|█▋        | 92/541 [25:24<3:50:15, 30.77s/it]Requesting API:  17%|█▋        | 93/541 [25:25<2:42:37, 21.78s/it]Requesting API:  17%|█▋        | 94/541 [25:57<3:05:24, 24.89s/it]2026-07-25:20:46:16 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:46:16 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  18%|█▊        | 95/541 [26:20<3:00:56, 24.34s/it]2026-07-25:20:46:31 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:46:31 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  18%|█▊        | 96/541 [26:43<2:57:22, 23.92s/it]Requesting API:  18%|█▊        | 97/541 [26:57<2:36:11, 21.11s/it]Requesting API:  18%|█▊        | 98/541 [27:00<1:55:01, 15.58s/it]Requesting API:  18%|█▊        | 99/541 [27:04<1:28:39, 12.03s/it]Requesting API:  18%|█▊        | 100/541 [27:07<1:09:33,  9.46s/it]Requesting API:  19%|█▊        | 101/541 [27:14<1:03:53,  8.71s/it]Requesting API:  19%|█▉        | 102/541 [27:52<2:08:34, 17.57s/it]Requesting API:  19%|█▉        | 103/541 [27:58<1:41:13, 13.87s/it]Requesting API:  19%|█▉        | 104/541 [28:12<1:41:32, 13.94s/it]Requesting API:  19%|█▉        | 105/541 [28:32<1:54:27, 15.75s/it]Requesting API:  20%|█▉        | 106/541 [28:39<1:36:50, 13.36s/it]Requesting API:  20%|█▉        | 107/541 [28:54<1:39:02, 13.69s/it]Requesting API:  20%|█▉        | 108/541 [29:06<1:35:32, 13.24s/it]Requesting API:  20%|██        | 109/541 [29:25<1:47:35, 14.94s/it]Requesting API:  20%|██        | 110/541 [29:35<1:36:52, 13.49s/it]Requesting API:  21%|██        | 111/541 [29:49<1:36:55, 13.52s/it]Requesting API:  21%|██        | 112/541 [30:33<2:43:16, 22.84s/it]Requesting API:  21%|██        | 113/541 [30:53<2:37:10, 22.03s/it]Requesting API:  21%|██        | 114/541 [30:55<1:52:12, 15.77s/it]Requesting API:  21%|██▏       | 115/541 [31:20<2:13:12, 18.76s/it]Requesting API:  21%|██▏       | 116/541 [31:34<2:01:31, 17.16s/it]Requesting API:  22%|██▏       | 117/541 [31:44<1:47:01, 15.14s/it]Requesting API:  22%|██▏       | 118/541 [32:13<2:16:03, 19.30s/it]Requesting API:  22%|██▏       | 119/541 [32:51<2:55:11, 24.91s/it]2026-07-25:20:53:09 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:53:09 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:53:29 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:53:29 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:53:37 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:53:37 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  22%|██▏       | 120/541 [33:49<4:03:25, 34.69s/it]2026-07-25:20:54:03 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:54:03 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:54:22 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:54:22 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:54:32 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:54:32 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:54:46 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:54:46 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  22%|██▏       | 121/541 [35:22<6:05:36, 52.23s/it]Requesting API:  23%|██▎       | 122/541 [35:50<5:14:18, 45.01s/it]2026-07-25:20:55:52 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:55:52 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  23%|██▎       | 123/541 [35:56<3:51:21, 33.21s/it]Requesting API:  23%|██▎       | 124/541 [36:00<2:49:35, 24.40s/it]Requesting API:  23%|██▎       | 125/541 [36:33<3:09:01, 27.26s/it]2026-07-25:20:57:10 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:57:10 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  23%|██▎       | 126/541 [37:35<4:20:01, 37.59s/it]2026-07-25:20:58:10 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:58:10 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:58:30 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:58:30 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:58:38 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:58:38 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:58:46 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:58:46 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  23%|██▎       | 127/541 [38:56<5:48:16, 50.47s/it]Requesting API:  24%|██▎       | 128/541 [39:19<4:51:15, 42.31s/it]2026-07-25:20:59:33 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:59:33 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:20:59:47 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:20:59:47 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  24%|██▍       | 129/541 [39:52<4:30:58, 39.46s/it]Requesting API:  24%|██▍       | 130/541 [40:13<3:53:15, 34.05s/it]Requesting API:  24%|██▍       | 131/541 [40:19<2:54:51, 25.59s/it]Requesting API:  24%|██▍       | 132/541 [40:34<2:33:26, 22.51s/it]Requesting API:  25%|██▍       | 133/541 [40:46<2:10:09, 19.14s/it]Requesting API:  25%|██▍       | 134/541 [40:46<1:31:52, 13.55s/it]Requesting API:  25%|██▍       | 135/541 [41:03<1:37:38, 14.43s/it]Requesting API:  25%|██▌       | 136/541 [41:17<1:37:32, 14.45s/it]Requesting API:  25%|██▌       | 137/541 [41:31<1:36:05, 14.27s/it]Requesting API:  26%|██▌       | 138/541 [41:56<1:57:36, 17.51s/it]Requesting API:  26%|██▌       | 139/541 [42:07<1:43:24, 15.44s/it]Requesting API:  26%|██▌       | 140/541 [42:12<1:22:04, 12.28s/it]Requesting API:  26%|██▌       | 141/541 [42:17<1:08:16, 10.24s/it]Requesting API:  26%|██▌       | 142/541 [42:36<1:25:42, 12.89s/it]Requesting API:  26%|██▋       | 143/541 [42:48<1:24:20, 12.71s/it]Requesting API:  27%|██▋       | 144/541 [43:29<2:20:01, 21.16s/it]Requesting API:  27%|██▋       | 145/541 [44:02<2:42:21, 24.60s/it]Requesting API:  27%|██▋       | 146/541 [44:04<1:58:26, 17.99s/it]Requesting API:  27%|██▋       | 147/541 [44:46<2:45:11, 25.16s/it]Requesting API:  27%|██▋       | 148/541 [44:50<2:02:14, 18.66s/it]Requesting API:  28%|██▊       | 149/541 [44:58<1:41:12, 15.49s/it]Requesting API:  28%|██▊       | 150/541 [45:03<1:20:08, 12.30s/it]Requesting API:  28%|██▊       | 151/541 [45:06<1:01:59,  9.54s/it]Requesting API:  28%|██▊       | 152/541 [45:08<47:49,  7.38s/it]  Requesting API:  28%|██▊       | 153/541 [45:33<1:22:08, 12.70s/it]Requesting API:  28%|██▊       | 154/541 [45:40<1:10:24, 10.92s/it]Requesting API:  29%|██▊       | 155/541 [46:05<1:36:56, 15.07s/it]Requesting API:  29%|██▉       | 156/541 [46:23<1:42:11, 15.93s/it]Requesting API:  29%|██▉       | 157/541 [46:28<1:20:36, 12.59s/it]Requesting API:  29%|██▉       | 158/541 [46:36<1:12:39, 11.38s/it]Requesting API:  29%|██▉       | 159/541 [47:03<1:41:05, 15.88s/it]Requesting API:  30%|██▉       | 160/541 [47:31<2:05:24, 19.75s/it]Requesting API:  30%|██▉       | 161/541 [47:41<1:45:20, 16.63s/it]Requesting API:  30%|██▉       | 162/541 [47:59<1:49:03, 17.27s/it]Requesting API:  30%|███       | 163/541 [48:11<1:38:52, 15.70s/it]Requesting API:  30%|███       | 164/541 [48:13<1:12:10, 11.49s/it]Requesting API:  30%|███       | 165/541 [48:14<51:09,  8.16s/it]  Requesting API:  31%|███       | 166/541 [48:29<1:03:58, 10.24s/it]Requesting API:  31%|███       | 167/541 [48:32<50:07,  8.04s/it]  Requesting API:  31%|███       | 168/541 [48:36<43:08,  6.94s/it]Requesting API:  31%|███       | 169/541 [48:40<37:07,  5.99s/it]Requesting API:  31%|███▏      | 170/541 [49:09<1:19:46, 12.90s/it]Requesting API:  32%|███▏      | 171/541 [49:12<1:01:17,  9.94s/it]Requesting API:  32%|███▏      | 172/541 [49:16<51:34,  8.39s/it]  Requesting API:  32%|███▏      | 173/541 [49:34<1:07:42, 11.04s/it]Requesting API:  32%|███▏      | 174/541 [49:43<1:04:13, 10.50s/it]Requesting API:  32%|███▏      | 175/541 [49:47<52:54,  8.67s/it]  Requesting API:  33%|███▎      | 176/541 [50:02<1:04:34, 10.62s/it]Requesting API:  33%|███▎      | 177/541 [50:42<1:57:18, 19.34s/it]Requesting API:  33%|███▎      | 178/541 [50:51<1:38:13, 16.24s/it]Requesting API:  33%|███▎      | 179/541 [50:54<1:13:37, 12.20s/it]Requesting API:  33%|███▎      | 180/541 [50:56<55:01,  9.15s/it]  Requesting API:  33%|███▎      | 181/541 [51:12<1:07:59, 11.33s/it]Requesting API:  34%|███▎      | 182/541 [51:15<51:45,  8.65s/it]  Requesting API:  34%|███▍      | 183/541 [51:26<55:23,  9.28s/it]Requesting API:  34%|███▍      | 184/541 [52:09<1:56:15, 19.54s/it]Requesting API:  34%|███▍      | 185/541 [52:13<1:27:29, 14.75s/it]Requesting API:  34%|███▍      | 186/541 [52:26<1:24:35, 14.30s/it]Requesting API:  35%|███▍      | 187/541 [52:42<1:27:42, 14.86s/it]Requesting API:  35%|███▍      | 188/541 [52:55<1:23:13, 14.15s/it]Requesting API:  35%|███▍      | 189/541 [53:29<1:58:37, 20.22s/it]Requesting API:  35%|███▌      | 190/541 [53:55<2:09:10, 22.08s/it]Requesting API:  35%|███▌      | 191/541 [53:59<1:35:59, 16.46s/it]Requesting API:  35%|███▌      | 192/541 [54:00<1:09:12, 11.90s/it]Requesting API:  36%|███▌      | 193/541 [54:11<1:07:38, 11.66s/it]Requesting API:  36%|███▌      | 194/541 [54:25<1:12:05, 12.46s/it]Requesting API:  36%|███▌      | 195/541 [55:24<2:32:08, 26.38s/it]Requesting API:  36%|███▌      | 196/541 [55:32<1:58:44, 20.65s/it]Requesting API:  36%|███▋      | 197/541 [55:57<2:06:07, 22.00s/it]Requesting API:  37%|███▋      | 198/541 [56:14<1:56:57, 20.46s/it]2026-07-25:21:16:23 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:21:16:23 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  37%|███▋      | 199/541 [56:29<1:47:17, 18.82s/it]Requesting API:  37%|███▋      | 200/541 [56:29<1:16:13, 13.41s/it]Requesting API:  37%|███▋      | 201/541 [56:33<58:49, 10.38s/it]  Requesting API:  37%|███▋      | 202/541 [56:33<41:38,  7.37s/it]Requesting API:  38%|███▊      | 203/541 [57:05<1:22:26, 14.64s/it]Requesting API:  38%|███▊      | 204/541 [57:36<1:50:50, 19.73s/it]Requesting API:  38%|███▊      | 205/541 [57:53<1:45:55, 18.92s/it]Requesting API:  38%|███▊      | 206/541 [58:30<2:15:15, 24.22s/it]Requesting API:  38%|███▊      | 207/541 [58:48<2:04:44, 22.41s/it]Requesting API:  38%|███▊      | 208/541 [58:54<1:36:25, 17.37s/it]Requesting API:  39%|███▊      | 209/541 [59:03<1:22:20, 14.88s/it]Requesting API:  39%|███▉      | 210/541 [59:03<58:20, 10.58s/it]  Requesting API:  39%|███▉      | 211/541 [1:00:02<2:17:03, 24.92s/it]Requesting API:  39%|███▉      | 212/541 [1:00:26<2:15:47, 24.76s/it]Requesting API:  39%|███▉      | 213/541 [1:00:51<2:16:30, 24.97s/it]Requesting API:  40%|███▉      | 214/541 [1:01:23<2:27:03, 26.98s/it]Requesting API:  40%|███▉      | 215/541 [1:01:27<1:48:28, 19.97s/it]2026-07-25:21:21:27 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:21:21:27 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:21:21:30 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:21:21:30 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:21:21:30 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:21:21:30 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  40%|███▉      | 216/541 [1:01:36<1:30:54, 16.78s/it]Requesting API:  40%|████      | 217/541 [1:01:38<1:06:24, 12.30s/it]Requesting API:  40%|████      | 218/541 [1:01:39<47:28,  8.82s/it]  Requesting API:  40%|████      | 219/541 [1:02:03<1:12:36, 13.53s/it]Requesting API:  41%|████      | 220/541 [1:02:05<53:29, 10.00s/it]  Requesting API:  41%|████      | 221/541 [1:02:23<1:06:23, 12.45s/it]Requesting API:  41%|████      | 222/541 [1:02:26<50:57,  9.58s/it]  Requesting API:  41%|████      | 223/541 [1:02:31<44:18,  8.36s/it]Requesting API:  41%|████▏     | 224/541 [1:02:57<1:11:07, 13.46s/it]Requesting API:  42%|████▏     | 225/541 [1:02:58<51:42,  9.82s/it]  Requesting API:  42%|████▏     | 226/541 [1:03:15<1:02:26, 11.89s/it]Requesting API:  42%|████▏     | 227/541 [1:03:16<45:03,  8.61s/it]  Requesting API:  42%|████▏     | 228/541 [1:03:27<48:46,  9.35s/it]Requesting API:  42%|████▏     | 229/541 [1:03:41<55:31, 10.68s/it]Requesting API:  43%|████▎     | 230/541 [1:03:42<41:11,  7.95s/it]Requesting API:  43%|████▎     | 231/541 [1:04:07<1:06:54, 12.95s/it]Requesting API:  43%|████▎     | 232/541 [1:04:35<1:30:05, 17.49s/it]Requesting API:  43%|████▎     | 233/541 [1:04:38<1:07:07, 13.08s/it]Requesting API:  43%|████▎     | 234/541 [1:04:52<1:08:11, 13.33s/it]Requesting API:  43%|████▎     | 235/541 [1:05:19<1:29:18, 17.51s/it]Requesting API:  44%|████▎     | 236/541 [1:05:33<1:24:03, 16.53s/it]Requesting API:  44%|████▍     | 237/541 [1:05:43<1:13:53, 14.58s/it]Requesting API:  44%|████▍     | 238/541 [1:05:55<1:09:50, 13.83s/it]Requesting API:  44%|████▍     | 239/541 [1:06:03<1:00:16, 11.98s/it]Requesting API:  44%|████▍     | 240/541 [1:06:20<1:07:38, 13.48s/it]Requesting API:  45%|████▍     | 241/541 [1:06:27<57:44, 11.55s/it]  Requesting API:  45%|████▍     | 242/541 [1:06:39<57:51, 11.61s/it]Requesting API:  45%|████▍     | 243/541 [1:06:51<58:33, 11.79s/it]Requesting API:  45%|████▌     | 244/541 [1:06:53<44:01,  8.89s/it]Requesting API:  45%|████▌     | 245/541 [1:06:55<33:51,  6.86s/it]Requesting API:  45%|████▌     | 246/541 [1:07:12<48:30,  9.87s/it]Requesting API:  46%|████▌     | 247/541 [1:07:14<36:45,  7.50s/it]Requesting API:  46%|████▌     | 248/541 [1:07:17<29:43,  6.09s/it]Requesting API:  46%|████▌     | 249/541 [1:07:23<30:22,  6.24s/it]Requesting API:  46%|████▌     | 250/541 [1:07:30<30:27,  6.28s/it]Requesting API:  46%|████▋     | 251/541 [1:07:42<39:26,  8.16s/it]Requesting API:  47%|████▋     | 252/541 [1:07:48<35:56,  7.46s/it]Requesting API:  47%|████▋     | 253/541 [1:08:11<57:14, 11.93s/it]Requesting API:  47%|████▋     | 254/541 [1:08:13<44:09,  9.23s/it]Requesting API:  47%|████▋     | 255/541 [1:08:26<48:40, 10.21s/it]Requesting API:  47%|████▋     | 256/541 [1:08:44<59:37, 12.55s/it]Requesting API:  48%|████▊     | 257/541 [1:09:21<1:34:40, 20.00s/it]Requesting API:  48%|████▊     | 258/541 [1:09:28<1:15:03, 15.91s/it]Requesting API:  48%|████▊     | 259/541 [1:09:29<54:27, 11.59s/it]  Requesting API:  48%|████▊     | 260/541 [1:09:44<58:45, 12.54s/it]Requesting API:  48%|████▊     | 261/541 [1:09:53<53:35, 11.49s/it]Requesting API:  48%|████▊     | 262/541 [1:10:00<46:37, 10.03s/it]Requesting API:  49%|████▊     | 263/541 [1:10:13<51:45, 11.17s/it]Requesting API:  49%|████▉     | 264/541 [1:10:30<58:45, 12.73s/it]Requesting API:  49%|████▉     | 265/541 [1:10:31<42:40,  9.28s/it]Requesting API:  49%|████▉     | 266/541 [1:10:43<46:01, 10.04s/it]Requesting API:  49%|████▉     | 267/541 [1:10:57<51:21, 11.25s/it]Requesting API:  50%|████▉     | 268/541 [1:11:11<55:23, 12.17s/it]Requesting API:  50%|████▉     | 269/541 [1:11:25<56:53, 12.55s/it]Requesting API:  50%|████▉     | 270/541 [1:11:28<43:46,  9.69s/it]Requesting API:  50%|█████     | 271/541 [1:12:01<1:15:04, 16.68s/it]Requesting API:  50%|█████     | 272/541 [1:12:05<58:38, 13.08s/it]  Requesting API:  50%|█████     | 273/541 [1:12:09<46:01, 10.30s/it]Requesting API:  51%|█████     | 274/541 [1:12:12<35:54,  8.07s/it]Requesting API:  51%|█████     | 275/541 [1:12:29<47:14, 10.66s/it]Requesting API:  51%|█████     | 276/541 [1:12:35<41:06,  9.31s/it]Requesting API:  51%|█████     | 277/541 [1:12:46<43:49,  9.96s/it]Requesting API:  51%|█████▏    | 278/541 [1:13:02<51:41, 11.79s/it]Requesting API:  52%|█████▏    | 279/541 [1:13:07<41:54,  9.60s/it]Requesting API:  52%|█████▏    | 280/541 [1:13:09<31:36,  7.27s/it]Requesting API:  52%|█████▏    | 281/541 [1:13:11<25:03,  5.78s/it]Requesting API:  52%|█████▏    | 282/541 [1:13:40<54:35, 12.65s/it]Requesting API:  52%|█████▏    | 283/541 [1:13:55<57:08, 13.29s/it]Requesting API:  52%|█████▏    | 284/541 [1:13:59<45:24, 10.60s/it]Requesting API:  53%|█████▎    | 285/541 [1:14:15<52:00, 12.19s/it]Requesting API:  53%|█████▎    | 286/541 [1:14:22<45:54, 10.80s/it]Requesting API:  53%|█████▎    | 287/541 [1:14:50<1:07:07, 15.86s/it]Requesting API:  53%|█████▎    | 288/541 [1:14:52<48:48, 11.58s/it]  Requesting API:  53%|█████▎    | 289/541 [1:15:07<53:30, 12.74s/it]Requesting API:  54%|█████▎    | 290/541 [1:15:15<47:16, 11.30s/it]Requesting API:  54%|█████▍    | 291/541 [1:15:21<39:52,  9.57s/it]Requesting API:  54%|█████▍    | 292/541 [1:15:25<33:28,  8.06s/it]Requesting API:  54%|█████▍    | 293/541 [1:15:27<25:56,  6.28s/it]Requesting API:  54%|█████▍    | 294/541 [1:15:41<34:55,  8.48s/it]Requesting API:  55%|█████▍    | 295/541 [1:16:08<58:19, 14.22s/it]Requesting API:  55%|█████▍    | 296/541 [1:16:31<1:08:47, 16.85s/it]Requesting API:  55%|█████▍    | 297/541 [1:16:34<50:39, 12.46s/it]  Requesting API:  55%|█████▌    | 298/541 [1:16:40<43:30, 10.74s/it]Requesting API:  55%|█████▌    | 299/541 [1:16:50<42:31, 10.54s/it]Requesting API:  55%|█████▌    | 300/541 [1:17:24<1:09:32, 17.31s/it]Requesting API:  56%|█████▌    | 301/541 [1:17:41<1:08:55, 17.23s/it]Requesting API:  56%|█████▌    | 302/541 [1:17:51<1:01:01, 15.32s/it]Requesting API:  56%|█████▌    | 303/541 [1:17:55<46:34, 11.74s/it]  Requesting API:  56%|█████▌    | 304/541 [1:18:21<1:03:07, 15.98s/it]Requesting API:  56%|█████▋    | 305/541 [1:18:50<1:18:33, 19.97s/it]Requesting API:  57%|█████▋    | 306/541 [1:18:58<1:04:03, 16.36s/it]Requesting API:  57%|█████▋    | 307/541 [1:19:12<1:01:19, 15.72s/it]Requesting API:  57%|█████▋    | 308/541 [1:19:44<1:20:21, 20.69s/it]Requesting API:  57%|█████▋    | 309/541 [1:20:12<1:27:47, 22.70s/it]Requesting API:  57%|█████▋    | 310/541 [1:20:23<1:14:30, 19.35s/it]Requesting API:  57%|█████▋    | 311/541 [1:20:26<55:09, 14.39s/it]  Requesting API:  58%|█████▊    | 312/541 [1:20:56<1:12:05, 18.89s/it]Requesting API:  58%|█████▊    | 313/541 [1:21:01<56:33, 14.88s/it]  Requesting API:  58%|█████▊    | 314/541 [1:21:02<40:35, 10.73s/it]Requesting API:  58%|█████▊    | 315/541 [1:21:30<59:47, 15.87s/it]Requesting API:  58%|█████▊    | 316/541 [1:21:34<46:05, 12.29s/it]Requesting API:  59%|█████▊    | 317/541 [1:21:37<35:05,  9.40s/it]Requesting API:  59%|█████▉    | 318/541 [1:21:46<34:30,  9.29s/it]Requesting API:  59%|█████▉    | 319/541 [1:21:47<26:00,  7.03s/it]Requesting API:  59%|█████▉    | 320/541 [1:22:06<39:07, 10.62s/it]Requesting API:  59%|█████▉    | 321/541 [1:22:17<38:28, 10.49s/it]Requesting API:  60%|█████▉    | 322/541 [1:22:24<34:47,  9.53s/it]Requesting API:  60%|█████▉    | 323/541 [1:22:27<27:57,  7.69s/it]Requesting API:  60%|█████▉    | 324/541 [1:22:37<29:54,  8.27s/it]Requesting API:  60%|██████    | 325/541 [1:22:39<22:41,  6.30s/it]Requesting API:  60%|██████    | 326/541 [1:23:00<39:14, 10.95s/it]Requesting API:  60%|██████    | 327/541 [1:23:16<43:47, 12.28s/it]Requesting API:  61%|██████    | 328/541 [1:23:18<32:56,  9.28s/it]Requesting API:  61%|██████    | 329/541 [1:23:28<33:25,  9.46s/it]Requesting API:  61%|██████    | 330/541 [1:24:12<1:10:15, 19.98s/it]Requesting API:  61%|██████    | 331/541 [1:24:18<54:34, 15.59s/it]  Requesting API:  61%|██████▏   | 332/541 [1:24:24<44:37, 12.81s/it]Requesting API:  62%|██████▏   | 333/541 [1:24:56<1:04:17, 18.54s/it]Requesting API:  62%|██████▏   | 334/541 [1:25:22<1:11:56, 20.85s/it]Requesting API:  62%|██████▏   | 335/541 [1:25:23<51:08, 14.90s/it]  Requesting API:  62%|██████▏   | 336/541 [1:25:39<52:05, 15.25s/it]Requesting API:  62%|██████▏   | 337/541 [1:25:45<42:03, 12.37s/it]Requesting API:  62%|██████▏   | 338/541 [1:25:56<40:19, 11.92s/it]Requesting API:  63%|██████▎   | 339/541 [1:26:21<53:39, 15.94s/it]Requesting API:  63%|██████▎   | 340/541 [1:26:53<1:09:26, 20.73s/it]Requesting API:  63%|██████▎   | 341/541 [1:27:15<1:10:32, 21.16s/it]Requesting API:  63%|██████▎   | 342/541 [1:27:42<1:15:38, 22.81s/it]Requesting API:  63%|██████▎   | 343/541 [1:28:01<1:11:44, 21.74s/it]2026-07-25:21:48:15 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:21:48:15 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:21:48:25 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:21:48:25 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  64%|██████▎   | 344/541 [1:28:37<1:25:13, 25.96s/it]Requesting API:  64%|██████▍   | 345/541 [1:28:43<1:05:26, 20.03s/it]Requesting API:  64%|██████▍   | 346/541 [1:28:48<50:37, 15.58s/it]  Requesting API:  64%|██████▍   | 347/541 [1:29:00<46:10, 14.28s/it]Requesting API:  64%|██████▍   | 348/541 [1:29:08<40:23, 12.56s/it]Requesting API:  65%|██████▍   | 349/541 [1:29:28<46:56, 14.67s/it]Requesting API:  65%|██████▍   | 350/541 [1:29:30<34:34, 10.86s/it]Requesting API:  65%|██████▍   | 351/541 [1:29:40<34:15, 10.82s/it]Requesting API:  65%|██████▌   | 352/541 [1:30:02<44:00, 13.97s/it]Requesting API:  65%|██████▌   | 353/541 [1:30:07<35:43, 11.40s/it]Requesting API:  65%|██████▌   | 354/541 [1:30:31<47:21, 15.20s/it]Requesting API:  66%|██████▌   | 355/541 [1:31:01<1:00:20, 19.46s/it]Requesting API:  66%|██████▌   | 356/541 [1:31:36<1:14:47, 24.26s/it]Requesting API:  66%|██████▌   | 357/541 [1:31:41<56:31, 18.43s/it]  Requesting API:  66%|██████▌   | 358/541 [1:31:51<48:51, 16.02s/it]Requesting API:  66%|██████▋   | 359/541 [1:31:54<36:47, 12.13s/it]Requesting API:  67%|██████▋   | 360/541 [1:32:10<39:25, 13.07s/it]Requesting API:  67%|██████▋   | 361/541 [1:32:16<33:01, 11.01s/it]Requesting API:  67%|██████▋   | 362/541 [1:32:49<52:56, 17.75s/it]Requesting API:  67%|██████▋   | 363/541 [1:32:55<41:35, 14.02s/it]Requesting API:  67%|██████▋   | 364/541 [1:33:17<48:52, 16.57s/it]Requesting API:  67%|██████▋   | 365/541 [1:33:32<47:14, 16.11s/it]Requesting API:  68%|██████▊   | 366/541 [1:34:02<59:09, 20.28s/it]Requesting API:  68%|██████▊   | 367/541 [1:34:16<52:57, 18.26s/it]Requesting API:  68%|██████▊   | 368/541 [1:34:38<55:42, 19.32s/it]Requesting API:  68%|██████▊   | 369/541 [1:35:01<58:40, 20.47s/it]Requesting API:  68%|██████▊   | 370/541 [1:35:02<41:50, 14.68s/it]Requesting API:  69%|██████▊   | 371/541 [1:35:16<41:00, 14.47s/it]Requesting API:  69%|██████▉   | 372/541 [1:35:45<52:50, 18.76s/it]Requesting API:  69%|██████▉   | 373/541 [1:36:05<53:47, 19.21s/it]Requesting API:  69%|██████▉   | 374/541 [1:36:24<53:47, 19.33s/it]Requesting API:  69%|██████▉   | 375/541 [1:36:28<40:33, 14.66s/it]2026-07-25:21:57:07 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:21:57:07 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:21:57:13 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:21:57:13 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  70%|██████▉   | 376/541 [1:37:29<1:18:28, 28.54s/it]2026-07-25:21:57:52 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:21:57:52 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  70%|██████▉   | 377/541 [1:38:05<1:23:44, 30.63s/it]2026-07-25:21:58:29 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:21:58:29 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  70%|██████▉   | 378/541 [1:38:39<1:26:15, 31.75s/it]Requesting API:  70%|███████   | 379/541 [1:39:07<1:22:37, 30.60s/it]Requesting API:  70%|███████   | 380/541 [1:39:17<1:05:33, 24.43s/it]Requesting API:  70%|███████   | 381/541 [1:39:41<1:04:29, 24.18s/it]Requesting API:  71%|███████   | 382/541 [1:39:42<45:40, 17.23s/it]  Requesting API:  71%|███████   | 383/541 [1:39:58<45:01, 17.10s/it]Requesting API:  71%|███████   | 384/541 [1:40:00<32:41, 12.50s/it]Requesting API:  71%|███████   | 385/541 [1:40:22<39:24, 15.16s/it]Requesting API:  71%|███████▏  | 386/541 [1:40:37<39:38, 15.34s/it]Requesting API:  72%|███████▏  | 387/541 [1:41:22<1:02:15, 24.26s/it]Requesting API:  72%|███████▏  | 388/541 [1:41:28<47:38, 18.68s/it]  2026-07-25:22:02:14 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:02:14 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:02:26 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:02:26 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  72%|███████▏  | 389/541 [1:42:51<1:36:18, 38.02s/it]2026-07-25:22:03:02 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:03:02 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  72%|███████▏  | 390/541 [1:43:20<1:29:02, 35.38s/it]Requesting API:  72%|███████▏  | 391/541 [1:43:35<1:13:12, 29.28s/it]Requesting API:  72%|███████▏  | 392/541 [1:43:40<54:09, 21.81s/it]  Requesting API:  73%|███████▎  | 393/541 [1:43:44<40:56, 16.60s/it]Requesting API:  73%|███████▎  | 394/541 [1:43:47<30:36, 12.50s/it]Requesting API:  73%|███████▎  | 395/541 [1:43:52<24:38, 10.13s/it]Requesting API:  73%|███████▎  | 396/541 [1:44:09<29:57, 12.39s/it]Requesting API:  73%|███████▎  | 397/541 [1:44:18<27:02, 11.27s/it]Requesting API:  74%|███████▎  | 398/541 [1:44:42<36:12, 15.19s/it]Requesting API:  74%|███████▍  | 399/541 [1:44:49<30:04, 12.71s/it]Requesting API:  74%|███████▍  | 400/541 [1:45:18<40:50, 17.38s/it]Requesting API:  74%|███████▍  | 401/541 [1:45:31<37:27, 16.05s/it]Requesting API:  74%|███████▍  | 402/541 [1:45:45<36:02, 15.56s/it]Requesting API:  74%|███████▍  | 403/541 [1:46:01<35:51, 15.59s/it]Requesting API:  75%|███████▍  | 404/541 [1:46:03<26:21, 11.55s/it]Requesting API:  75%|███████▍  | 405/541 [1:46:04<18:48,  8.30s/it]Requesting API:  75%|███████▌  | 406/541 [1:46:28<29:20, 13.04s/it]Requesting API:  75%|███████▌  | 407/541 [1:46:53<37:28, 16.78s/it]Requesting API:  75%|███████▌  | 408/541 [1:47:20<43:35, 19.66s/it]Requesting API:  76%|███████▌  | 409/541 [1:47:45<47:00, 21.36s/it]Requesting API:  76%|███████▌  | 410/541 [1:47:48<34:33, 15.83s/it]Requesting API:  76%|███████▌  | 411/541 [1:47:49<24:51, 11.47s/it]Requesting API:  76%|███████▌  | 412/541 [1:47:59<23:47, 11.06s/it]Requesting API:  76%|███████▋  | 413/541 [1:48:09<22:52, 10.73s/it]Requesting API:  77%|███████▋  | 414/541 [1:48:17<21:09,  9.99s/it]Requesting API:  77%|███████▋  | 415/541 [1:48:22<17:19,  8.25s/it]Requesting API:  77%|███████▋  | 416/541 [1:48:34<19:51,  9.53s/it]Requesting API:  77%|███████▋  | 417/541 [1:48:37<15:49,  7.66s/it]Requesting API:  77%|███████▋  | 418/541 [1:48:57<23:20, 11.39s/it]Requesting API:  77%|███████▋  | 419/541 [1:49:09<23:02, 11.33s/it]Requesting API:  78%|███████▊  | 420/541 [1:49:11<17:21,  8.61s/it]Requesting API:  78%|███████▊  | 421/541 [1:49:20<17:20,  8.67s/it]Requesting API:  78%|███████▊  | 422/541 [1:49:26<15:59,  8.06s/it]Requesting API:  78%|███████▊  | 423/541 [1:49:28<11:50,  6.02s/it]Requesting API:  78%|███████▊  | 424/541 [1:49:30<09:48,  5.03s/it]Requesting API:  79%|███████▊  | 425/541 [1:49:33<08:29,  4.39s/it]Requesting API:  79%|███████▊  | 426/541 [1:49:35<07:06,  3.71s/it]Requesting API:  79%|███████▉  | 427/541 [1:50:03<20:39, 10.87s/it]Requesting API:  79%|███████▉  | 428/541 [1:50:21<24:24, 12.96s/it]Requesting API:  79%|███████▉  | 429/541 [1:50:56<36:45, 19.69s/it]Requesting API:  79%|███████▉  | 430/541 [1:51:55<57:59, 31.35s/it]Requesting API:  80%|███████▉  | 431/541 [1:51:57<41:29, 22.63s/it]Requesting API:  80%|███████▉  | 432/541 [1:52:45<54:43, 30.13s/it]Requesting API:  80%|████████  | 433/541 [1:53:11<52:23, 29.11s/it]Requesting API:  80%|████████  | 434/541 [1:53:26<43:57, 24.65s/it]2026-07-25:22:14:06 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:14:06 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  80%|████████  | 435/541 [1:54:11<54:16, 30.72s/it]Requesting API:  81%|████████  | 436/541 [1:54:20<42:33, 24.32s/it]2026-07-25:22:14:24 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:14:24 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:14:25 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:14:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:14:28 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:14:28 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:14:31 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:14:31 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:14:33 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:14:33 INFO     [models.api_models:607] Retry attempt 1
+Requesting API:  81%|████████  | 437/541 [1:54:38<38:41, 22.32s/it]Requesting API:  81%|████████  | 438/541 [1:54:39<27:33, 16.06s/it]Requesting API:  81%|████████  | 439/541 [1:54:53<26:04, 15.34s/it]Requesting API:  81%|████████▏ | 440/541 [1:55:11<27:05, 16.10s/it]Requesting API:  82%|████████▏ | 441/541 [1:55:22<24:17, 14.57s/it]Requesting API:  82%|████████▏ | 442/541 [1:55:46<29:06, 17.64s/it]Requesting API:  82%|████████▏ | 443/541 [1:56:17<35:02, 21.45s/it]Requesting API:  82%|████████▏ | 444/541 [1:56:34<32:26, 20.07s/it]Requesting API:  82%|████████▏ | 445/541 [1:56:51<30:37, 19.14s/it]Requesting API:  82%|████████▏ | 446/541 [1:57:15<32:47, 20.71s/it]Requesting API:  83%|████████▎ | 447/541 [1:57:47<37:41, 24.05s/it]Requesting API:  83%|████████▎ | 448/541 [1:57:52<28:32, 18.41s/it]Requesting API:  83%|████████▎ | 449/541 [1:57:53<20:26, 13.33s/it]Requesting API:  83%|████████▎ | 450/541 [1:57:59<16:38, 10.97s/it]Requesting API:  83%|████████▎ | 451/541 [1:58:00<12:03,  8.04s/it]Requesting API:  84%|████████▎ | 452/541 [1:58:03<09:32,  6.43s/it]Requesting API:  84%|████████▎ | 453/541 [1:58:29<18:19, 12.49s/it]Requesting API:  84%|████████▍ | 454/541 [1:58:56<24:17, 16.75s/it]Requesting API:  84%|████████▍ | 455/541 [1:59:16<25:26, 17.75s/it]Requesting API:  84%|████████▍ | 456/541 [1:59:33<24:50, 17.54s/it]Requesting API:  84%|████████▍ | 457/541 [1:59:35<17:50, 12.74s/it]Requesting API:  85%|████████▍ | 458/541 [2:00:14<28:37, 20.69s/it]Requesting API:  85%|████████▍ | 459/541 [2:01:11<43:17, 31.68s/it]Requesting API:  85%|████████▌ | 460/541 [2:01:13<30:43, 22.75s/it]Requesting API:  85%|████████▌ | 461/541 [2:01:15<22:02, 16.53s/it]Requesting API:  85%|████████▌ | 462/541 [2:01:21<17:33, 13.34s/it]Requesting API:  86%|████████▌ | 463/541 [2:01:24<13:05, 10.07s/it]Requesting API:  86%|████████▌ | 464/541 [2:01:34<12:55, 10.08s/it]Requesting API:  86%|████████▌ | 465/541 [2:01:44<12:57, 10.22s/it]Requesting API:  86%|████████▌ | 466/541 [2:01:48<10:24,  8.32s/it]Requesting API:  86%|████████▋ | 467/541 [2:01:59<11:07,  9.03s/it]Requesting API:  87%|████████▋ | 468/541 [2:02:24<16:53, 13.89s/it]Requesting API:  87%|████████▋ | 469/541 [2:03:03<25:40, 21.40s/it]Requesting API:  87%|████████▋ | 470/541 [2:03:05<18:31, 15.65s/it]Requesting API:  87%|████████▋ | 471/541 [2:03:07<13:19, 11.43s/it]Requesting API:  87%|████████▋ | 472/541 [2:03:37<19:27, 16.92s/it]Requesting API:  87%|████████▋ | 473/541 [2:03:40<14:31, 12.82s/it]Requesting API:  88%|████████▊ | 474/541 [2:04:04<18:16, 16.36s/it]Requesting API:  88%|████████▊ | 475/541 [2:04:08<13:38, 12.40s/it]Requesting API:  88%|████████▊ | 476/541 [2:05:06<28:22, 26.19s/it]Requesting API:  88%|████████▊ | 477/541 [2:05:07<19:48, 18.56s/it]Requesting API:  88%|████████▊ | 478/541 [2:05:10<14:35, 13.90s/it]Requesting API:  89%|████████▊ | 479/541 [2:05:12<10:41, 10.34s/it]Requesting API:  89%|████████▊ | 480/541 [2:05:37<14:56, 14.70s/it]Requesting API:  89%|████████▉ | 481/541 [2:05:53<15:13, 15.23s/it]Requesting API:  89%|████████▉ | 482/541 [2:06:16<17:11, 17.48s/it]Requesting API:  89%|████████▉ | 483/541 [2:06:18<12:25, 12.85s/it]Requesting API:  89%|████████▉ | 484/541 [2:06:53<18:25, 19.40s/it]Requesting API:  90%|████████▉ | 485/541 [2:06:54<13:07, 14.06s/it]Requesting API:  90%|████████▉ | 486/541 [2:06:56<09:24, 10.27s/it]Requesting API:  90%|█████████ | 487/541 [2:07:00<07:45,  8.62s/it]Requesting API:  90%|█████████ | 488/541 [2:07:11<08:09,  9.24s/it]Requesting API:  90%|█████████ | 489/541 [2:07:13<06:10,  7.13s/it]Requesting API:  91%|█████████ | 490/541 [2:07:14<04:22,  5.14s/it]Requesting API:  91%|█████████ | 491/541 [2:07:14<03:07,  3.74s/it]Requesting API:  91%|█████████ | 492/541 [2:07:15<02:15,  2.77s/it]Requesting API:  91%|█████████ | 493/541 [2:07:28<04:38,  5.81s/it]Requesting API:  91%|█████████▏| 494/541 [2:07:37<05:21,  6.84s/it]Requesting API:  91%|█████████▏| 495/541 [2:07:37<03:46,  4.93s/it]Requesting API:  92%|█████████▏| 496/541 [2:07:38<02:41,  3.60s/it]Requesting API:  92%|█████████▏| 497/541 [2:07:47<03:54,  5.32s/it]Requesting API:  92%|█████████▏| 498/541 [2:07:48<02:46,  3.87s/it]Requesting API:  92%|█████████▏| 499/541 [2:08:18<08:17, 11.85s/it]Requesting API:  92%|█████████▏| 500/541 [2:09:17<17:43, 25.95s/it]Requesting API:  93%|█████████▎| 501/541 [2:09:47<18:07, 27.19s/it]Requesting API:  93%|█████████▎| 502/541 [2:10:08<16:21, 25.17s/it]Requesting API:  93%|█████████▎| 503/541 [2:10:36<16:29, 26.03s/it]Requesting API:  93%|█████████▎| 504/541 [2:11:28<20:51, 33.84s/it]Requesting API:  93%|█████████▎| 505/541 [2:11:30<14:42, 24.52s/it]2026-07-25:22:32:11 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:32:11 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:32:12 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:32:12 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:32:12 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:32:12 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:32:25 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:32:25 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:32:34 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:32:34 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:32:35 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:32:35 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:32:35 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:32:35 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:32:44 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:32:44 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:32:45 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:32:45 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:33:15 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:33:15 INFO     [models.api_models:607] Retry attempt 2
+Requesting API:  94%|█████████▎| 506/541 [2:14:00<36:12, 62.07s/it]Requesting API:  94%|█████████▎| 507/541 [2:14:44<32:00, 56.48s/it]2026-07-25:22:35:05 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:35:05 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:35:33 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:35:33 INFO     [models.api_models:607] Retry attempt 2
+Requesting API:  94%|█████████▍| 508/541 [2:16:14<36:41, 66.72s/it]2026-07-25:22:36:28 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:36:28 INFO     [models.api_models:607] Retry attempt 2
+Requesting API:  94%|█████████▍| 509/541 [2:16:49<30:31, 57.24s/it]Requesting API:  94%|█████████▍| 510/541 [2:17:06<23:15, 45.02s/it]2026-07-25:22:37:13 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:37:13 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:37:26 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:37:26 INFO     [models.api_models:607] Retry attempt 2
+Requesting API:  94%|█████████▍| 511/541 [2:17:31<19:30, 39.01s/it]2026-07-25:22:37:36 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:37:36 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:37:36 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:37:36 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:37:45 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:37:45 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:37:46 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:37:46 INFO     [models.api_models:607] Retry attempt 2
+2026-07-25:22:38:16 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:38:16 INFO     [models.api_models:607] Retry attempt 2
+Requesting API:  95%|█████████▍| 512/541 [2:18:45<24:02, 49.73s/it]Requesting API:  95%|█████████▍| 513/541 [2:19:32<22:42, 48.66s/it]Requesting API:  95%|█████████▌| 514/541 [2:19:53<18:13, 40.50s/it]Requesting API:  95%|█████████▌| 515/541 [2:20:15<15:06, 34.87s/it]Requesting API:  95%|█████████▌| 516/541 [2:21:13<17:29, 41.98s/it]2026-07-25:22:41:29 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:41:29 INFO     [models.api_models:607] Retry attempt 2
+Requesting API:  96%|█████████▌| 517/541 [2:21:48<15:56, 39.87s/it]2026-07-25:22:42:03 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+2026-07-25:22:42:03 INFO     [models.api_models:607] Retry attempt 2
+Requesting API:  96%|█████████▌| 518/541 [2:22:10<13:13, 34.50s/it]Requesting API:  96%|█████████▌| 519/541 [2:22:14<09:13, 25.16s/it]2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:TimeoutError(), (no outputs), retrying.
+Requesting API:  96%|█████████▌| 519/541 [2:22:31<06:02, 16.48s/it]
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:42:28 ERROR    [models.api_models:559] Exception:CancelledError(), (no outputs), retrying.
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/bin/lm_eval", line 6, in <module>
+    sys.exit(cli_evaluate())
+             ^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/__main__.py", line 10, in cli_evaluate
+    parser.execute(args)
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/_cli/harness.py", line 60, in execute
+    args.func(args)
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/_cli/run.py", line 391, in _execute
+    results = simple_evaluate(
+              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/utils.py", line 575, in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/evaluator.py", line 358, in simple_evaluate
+    results = evaluate(
+              ^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/utils.py", line 575, in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/evaluator.py", line 596, in evaluate
+    resps = getattr(lm, reqtype)(cloned_reqs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 825, in generate_until
+    asyncio.run(
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 631, in get_batched_requests
+    return await tqdm_asyncio.gather(*tasks, desc="Requesting API")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 79, in gather
+    res = [await f for f in cls.as_completed(ifs, loop=loop, timeout=timeout,
+           ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/asyncio/tasks.py", line 631, in _wait_for_one
+    return f.result()  # May raise f.exception().
+           ^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 553, in start
+    with self._timer:
+         ^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/helpers.py", line 759, in __exit__
+    raise asyncio.TimeoutError from exc_val
+TimeoutError
+Task exception was never retrieved
+future: <Task finished name='Task-1013' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-733' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-730' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-697' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-691' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-679' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-700' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-745' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-604' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-685' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-694' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-710' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-709' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-778' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-682' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=ServerDisconnectedError('Server disconnected')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 856, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 834, in _connect_and_send_request
+    await resp.start(conn)
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 558, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/streams.py", line 705, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+Task exception was never retrieved
+future: <Task finished name='Task-811' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=RuntimeError('Session is closed')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 581, in _request
+    raise RuntimeError("Session is closed")
+RuntimeError: Session is closed
+Task exception was never retrieved
+future: <Task finished name='Task-815' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=RuntimeError('Session is closed')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 581, in _request
+    raise RuntimeError("Session is closed")
+RuntimeError: Session is closed
+Task exception was never retrieved
+future: <Task finished name='Task-823' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=RuntimeError('Session is closed')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 581, in _request
+    raise RuntimeError("Session is closed")
+RuntimeError: Session is closed
+Task exception was never retrieved
+future: <Task finished name='Task-549' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=RuntimeError('Session is closed')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 581, in _request
+    raise RuntimeError("Session is closed")
+RuntimeError: Session is closed
+Task exception was never retrieved
+future: <Task finished name='Task-555' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=RuntimeError('Session is closed')>
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 560, in amodel_call
+    raise e
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 516, in amodel_call
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/aiohttp/client.py", line 581, in _request
+    raise RuntimeError("Session is closed")
+RuntimeError: Session is closed

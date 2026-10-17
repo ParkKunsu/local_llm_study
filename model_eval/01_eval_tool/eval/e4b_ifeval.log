@@ -1,0 +1,165 @@
+2026-07-25:22:42:29 INFO     [config.evaluate_config:307] Using default fewshot_as_multiturn=True.
+2026-07-25:22:42:35 INFO     [_cli.run:388] Selected Tasks: ['ifeval']
+2026-07-25:22:42:36 INFO     [evaluator:214] Setting random seed to 0 | Setting numpy seed to 1234 | Setting torch manual seed to 1234 | Setting fewshot manual seed to 1234
+2026-07-25:22:42:36 WARNING  [evaluator:226] generation_kwargs: {'reasoning_effort': 'none'} specified through cli, these settings will update set parameters in yaml tasks. Ensure 'do_sample=True' for non-greedy decoding!
+2026-07-25:22:42:36 INFO     [evaluator:239] Initializing local-chat-completions model, with arguments: {'model': 'gemma4:e4b', 'base_url': 'http://localhost:11434/v1/chat/completions', 'num_concurrent': 12, 'tokenized_requests': False, 'max_length': 8192, 'eos_string': '<end_of_turn>', 'max_gen_toks': 1024}
+2026-07-25:22:42:36 INFO     [models.api_models:179] Using max length 8192 - 1
+2026-07-25:22:42:36 INFO     [models.api_models:200] Using tokenizer None
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-07-25:22:42:39 INFO     [evaluator_utils:446] Selected tasks:
+2026-07-25:22:42:39 INFO     [evaluator_utils:480] Task: ifeval (ifeval/ifeval.yaml)
+2026-07-25:22:42:39 INFO     [evaluator:314] ifeval: Using gen_kwargs: {'until': [], 'do_sample': False, 'temperature': 0.0, 'max_gen_toks': 1280, 'reasoning_effort': 'none'}
+2026-07-25:22:42:39 INFO     [api.task:312] Building contexts for ifeval on rank 0...
+  0%|          | 0/541 [00:00<?, ?it/s]100%|██████████| 541/541 [00:00<00:00, 73792.47it/s]
+2026-07-25:22:42:39 INFO     [evaluator:585] Running generate_until requests
+2026-07-25:22:42:39 INFO     [models.api_models:747] Tokenized requests are disabled. Context + generation length is not checked.
+Requesting API:   0%|          | 0/541 [00:00<?, ?it/s]Requesting API:   0%|          | 1/541 [00:16<2:32:28, 16.94s/it]Requesting API:   0%|          | 2/541 [00:19<1:15:52,  8.45s/it]Requesting API:   1%|          | 3/541 [00:24<1:01:55,  6.91s/it]Requesting API:   1%|          | 4/541 [00:25<40:19,  4.51s/it]  Requesting API:   1%|          | 5/541 [00:34<54:36,  6.11s/it]Requesting API:   1%|          | 6/541 [00:42<59:27,  6.67s/it]Requesting API:   1%|▏         | 7/541 [00:48<57:42,  6.48s/it]Requesting API:   1%|▏         | 8/541 [00:55<59:02,  6.65s/it]Requesting API:   2%|▏         | 9/541 [00:57<46:49,  5.28s/it]Requesting API:   2%|▏         | 10/541 [01:00<40:24,  4.57s/it]Requesting API:   2%|▏         | 11/541 [01:00<28:24,  3.22s/it]Requesting API:   2%|▏         | 12/541 [01:03<26:21,  2.99s/it]Requesting API:   2%|▏         | 13/541 [01:06<26:54,  3.06s/it]Requesting API:   3%|▎         | 14/541 [01:11<33:54,  3.86s/it]Requesting API:   3%|▎         | 15/541 [01:14<30:58,  3.53s/it]Requesting API:   3%|▎         | 16/541 [01:17<28:42,  3.28s/it]Requesting API:   3%|▎         | 18/541 [01:17<16:11,  1.86s/it]Requesting API:   4%|▎         | 19/541 [01:18<13:18,  1.53s/it]Requesting API:   4%|▎         | 20/541 [01:18<10:34,  1.22s/it]Requesting API:   4%|▍         | 21/541 [01:22<15:44,  1.82s/it]Requesting API:   4%|▍         | 22/541 [01:23<15:07,  1.75s/it]Requesting API:   4%|▍         | 23/541 [01:25<14:13,  1.65s/it]Requesting API:   4%|▍         | 24/541 [01:27<15:54,  1.85s/it]Requesting API:   5%|▍         | 25/541 [01:34<29:58,  3.49s/it]Requesting API:   5%|▍         | 26/541 [01:42<39:16,  4.58s/it]Requesting API:   5%|▍         | 27/541 [01:43<30:40,  3.58s/it]Requesting API:   5%|▌         | 28/541 [01:43<22:39,  2.65s/it]Requesting API:   5%|▌         | 29/541 [01:44<17:21,  2.03s/it]Requesting API:   6%|▌         | 30/541 [01:45<15:44,  1.85s/it]Requesting API:   6%|▌         | 31/541 [01:47<14:27,  1.70s/it]Requesting API:   6%|▌         | 32/541 [01:59<41:41,  4.92s/it]Requesting API:   6%|▌         | 33/541 [01:59<30:21,  3.59s/it]Requesting API:   6%|▋         | 34/541 [02:00<23:05,  2.73s/it]Requesting API:   6%|▋         | 35/541 [02:03<22:30,  2.67s/it]Requesting API:   7%|▋         | 36/541 [02:03<16:22,  1.94s/it]Requesting API:   7%|▋         | 37/541 [02:07<22:20,  2.66s/it]Requesting API:   7%|▋         | 38/541 [02:18<43:25,  5.18s/it]Requesting API:   7%|▋         | 39/541 [02:20<34:07,  4.08s/it]Requesting API:   7%|▋         | 40/541 [02:25<35:25,  4.24s/it]Requesting API:   8%|▊         | 41/541 [02:35<49:58,  6.00s/it]Requesting API:   8%|▊         | 42/541 [02:37<41:52,  5.04s/it]Requesting API:   8%|▊         | 43/541 [02:39<33:19,  4.01s/it]Requesting API:   8%|▊         | 44/541 [02:41<28:45,  3.47s/it]Requesting API:   8%|▊         | 45/541 [02:45<30:00,  3.63s/it]Requesting API:   9%|▊         | 46/541 [02:46<21:59,  2.67s/it]Requesting API:   9%|▊         | 47/541 [02:49<22:25,  2.72s/it]Requesting API:   9%|▉         | 48/541 [02:54<29:05,  3.54s/it]Requesting API:   9%|▉         | 49/541 [03:01<37:28,  4.57s/it]Requesting API:   9%|▉         | 50/541 [03:11<51:36,  6.31s/it]Requesting API:   9%|▉         | 51/541 [03:12<36:41,  4.49s/it]Requesting API:  10%|▉         | 52/541 [03:12<27:29,  3.37s/it]Requesting API:  10%|▉         | 53/541 [03:19<35:22,  4.35s/it]Requesting API:  10%|▉         | 54/541 [03:20<26:10,  3.22s/it]Requesting API:  10%|█         | 55/541 [03:24<29:34,  3.65s/it]Requesting API:  10%|█         | 56/541 [03:25<22:48,  2.82s/it]Requesting API:  11%|█         | 57/541 [03:28<22:21,  2.77s/it]Requesting API:  11%|█         | 58/541 [03:30<20:00,  2.48s/it]Requesting API:  11%|█         | 59/541 [03:36<30:42,  3.82s/it]Requesting API:  11%|█         | 60/541 [03:41<31:31,  3.93s/it]Requesting API:  11%|█▏        | 61/541 [03:41<23:12,  2.90s/it]Requesting API:  11%|█▏        | 61/541 [03:45<29:36,  3.70s/it]
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:ServerDisconnectedError('Server disconnected'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+2026-07-25:22:46:25 ERROR    [models.api_models:559] Exception:RuntimeError('Session is closed'), (no outputs), retrying.
+2026-07-25:22:46:25 INFO     [models.api_models:607] Retry attempt 1
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 631, in get_batched_requests
+    return await tqdm_asyncio.gather(*tasks, desc="Requesting API")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/site-packages/tqdm/asyncio.py", line 79, in gather
+    res = [await f for f in cls.as_completed(ifs, loop=loop, timeout=timeout,
+           ^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/asyncio/tasks.py", line 627, in _wait_for_one
+    f = await done.get()
+        ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/asyncio/queues.py", line 158, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kspark/miniconda3/envs/llm/bin/lm_eval", line 6, in <module>
+    sys.exit(cli_evaluate())
+             ^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/__main__.py", line 10, in cli_evaluate
+    parser.execute(args)
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/_cli/harness.py", line 60, in execute
+    args.func(args)
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/_cli/run.py", line 391, in _execute
+    results = simple_evaluate(
+              ^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/utils.py", line 575, in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/evaluator.py", line 358, in simple_evaluate
+    results = evaluate(
+              ^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/utils.py", line 575, in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/evaluator.py", line 596, in evaluate
+    resps = getattr(lm, reqtype)(cloned_reqs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kspark/work/01_study/01_ollama/01_eval_tool/lm-evaluation-harness/lm_eval/models/api_models.py", line 825, in generate_until
+    asyncio.run(
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/kspark/miniconda3/envs/llm/lib/python3.12/asyncio/runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
